@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Foodly</string>
+    <string name="tagline">Fresh meals, delivered in minutes</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to discover top local restaurants</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">Join Foodly and enjoy fast delivery to your door</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="full_name_hint">Full name</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_button">Create Account</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="have_account">Already have an account? Sign in</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="deliver_to">Deliver to</string>
+    <string name="search_hint">Search restaurants, dishes, cuisines...</string>
+    <string name="categories_title">Categories</string>
+    <string name="recommended_title">Recommended for You</string>
+    <string name="best_sellers_title">Best Sellers</string>
+    <string name="popular_restaurants_title">Popular Restaurants</string>
+    <string name="promo_badge">FREE DELIVERY</string>
+    <string name="promo_title">20% OFF your first order</string>
+    <string name="promo_subtitle">Use code FOODLY20 at checkout today</string>
+    <string name="promo_cta">Order Now</string>
+
+    <!-- Cart & Checkout -->
+    <string name="cart_title">Your Basket</string>
+    <string name="empty_cart_title">Your basket is empty</string>
+    <string name="empty_cart_subtitle">Explore nearby restaurants and add your favorite dishes</string>
+    <string name="checkout_title">Checkout</string>
+    <string name="place_order">Place Order</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="delivery_fee">Delivery Fee</string>
+    <string name="total">Total</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="online_payment">Card / Apple Pay (Demo)</string>
+
+    <!-- Orders -->
+    <string name="orders_title">Your Orders</string>
+    <string name="empty_orders_title">No orders yet</string>
+    <string name="empty_orders_subtitle">Your past and active orders will appear here</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Account</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Sign Out</string>
+</resources>
